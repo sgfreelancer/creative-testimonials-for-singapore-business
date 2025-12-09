@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Creative Testimonials - Singapore Business</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f0f3fa;
+      margin: 0;
+      padding: 40px 0;
+    }
+    .testimonials-section {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 30px;
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 8px 32px 0 rgba(95,184,225,0.09);
+    }
+    .section-title {
+      text-align: center;
+      color: #0593d3;
+      font-size: 2.2em;
+      margin-bottom: 22px;
+      font-weight: bold;
+      letter-spacing: 1.5px;
+    }
+    .testimonials-grid {
+      display: flex;
+      gap: 1.8rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .testimonial-card {
+      background: linear-gradient(120deg,#e0f6ff 0%, #d0e6fa 100%);
+      border-radius: 14px;
+      box-shadow: 0 2px 8px rgba(124,189,229,0.08);
+      padding: 26px 24px 28px 24px;
+      width: 320px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: transform 0.16s;
+    }
+    .testimonial-card:hover {
+      transform: translateY(-7px) scale(1.027);
+      box-shadow: 0 6px 20px rgba(28,117,185,0.13);
+    }
+    .avatar {
+      width: 74px;
+      height: 74px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 2px 14px rgba(59,192,233,0.08);
+      margin-bottom: 15px;
+      border: 3px solid #d8f0fe;
+    }
+    .testimonial-text {
+      font-size: 1.05em;
+      color: #2b4256;
+      margin-bottom: 19px;
+      min-height: 70px;
+      text-align: center;
+    }
+    .name {
+      font-weight: 700;
+      color: #036eac;
+      font-size: 1.11em;
+      margin-bottom: 2px;
+    }
+    .position {
+      font-size: 0.9em;
+      color: #5799c6;
+      margin-bottom: 1px;
+    }
+    .singapore-flag {
+      width: 20px;
+      height: 14px;
+      display: inline-block;
+      margin-left: 6px;
+      vertical-align: -2px;
+    }
+    @media (max-width: 990px) {
+      .testimonials-grid { flex-direction: column; align-items: center; }
+      .testimonial-card { width: 93%; }
+    }
+  </style>
+</head>
+<body>
+  <section class="testimonials-section">
+    <h2 class="section-title">What Our Clients Say</h2>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <img src="https://randomuser.me/api/portraits/men/44.jpg" alt="Client 1" class="avatar">
+        <p class="testimonial-text">
+          “The team exceeded our expectations! Their creative solutions helped us reach new markets across Singapore, boosting our sales by 40%.”
+        </p>
+        <span class="name">Adrian Tan</span>
+        <span class="position">CEO, UrbanTech Solutions <img class="singapore-flag" src="https://cdn.jsdelivr.net/gh/hjnilsson/country-flags/svg/sg.svg" alt="SG Flag"></span>
+      </div>
+      <div class="testimonial-card">
+        <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Client 2" class="avatar">
+        <p class="testimonial-text">
+          “Their professionalism and attention to detail are top-notch. We felt supported every step of the way during our company’s rebranding.”
+        </p>
+        <span class="name">Li Mei Lim</span>
+        <span class="position">Marketing Head, Stellar Eats <img class="singapore-flag" src="https://cdn.jsdelivr.net/gh/hjnilsson/country-flags/svg/sg.svg" alt="SG Flag"></span>
+      </div>
+      <div class="testimonial-card">
+        <img src="https://randomuser.me/api/portraits/men/37.jpg" alt="Client 3" class="avatar">
+        <p class="testimonial-text">
+          “A truly creative partner who understands the Singapore market. Our project launch was seamless and the results remarkable.”
+        </p>
+        <span class="name">Samuel Chua</span>
+        <span class="position">Director, SmartFleet Asia <img class="singapore-flag" src="https://cdn.jsdelivr.net/gh/hjnilsson/country-flags/svg/sg.svg" alt="SG Flag"></span>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
